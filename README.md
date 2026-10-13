@@ -10,6 +10,7 @@ Sou Ewerthon Tavares.
 - Algoritmos
 - Estruturas de Dados
 - Engenharia de Software
+- Bancos de Dados Relacionais
 
 ## Tecnologias
 
