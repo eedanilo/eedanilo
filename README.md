@@ -1,27 +1,17 @@
-# Olá! 👋
+# Ewerthon Tavares
 
-Sou Ewerthon Tavares.
+Estudante de Ciência da Computação na UFCG, com foco em back-end e dados.
 
-🎓 Graduando em Ciência da Computação (UFCG)
+## Projeto em destaque
 
-💻 Interesse em
-
-- Back-end
-- Algoritmos
-- Estruturas de Dados
-- Engenharia de Software
-- Bancos de Dados Relacionais
+**[Plataforma de BI para restaurantes](https://github.com/eedanilo/godLevel)**: API em Python e FastAPI, PostgreSQL e painéis em Next.js para analisar faturamento, produtos, lojas, clientes e canais de venda. Inclui um construtor visual de consultas. Desenvolvida a partir de um desafio técnico da Nola.
 
 ## Tecnologias
 
-Java
-Python
-Git
-Linux
-Bash
-SQL
+- **Linguagens:** Python, Java, SQL, Bash
+- **Back-end e dados:** FastAPI, PostgreSQL
+- **Ferramentas:** Git, Docker, Linux, pytest
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/danilo-dantez-b4b09287/)
-edanilo@live.fr
+[LinkedIn](https://www.linkedin.com/in/danilo-dantez-b4b09287/) · [edanilo@live.fr](mailto:edanilo@live.fr)
